@@ -1,6 +1,7 @@
 import { getImageProps } from "next/image";
 import Link from "next/link";
 import { preload } from "react-dom";
+import { HeroVideo } from "@/components/home/HeroVideo";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { buttonClasses } from "@/lib/ui";
 
@@ -44,6 +45,7 @@ export function Hero() {
             className="size-full object-cover object-top lg:object-[62%_center] xl:object-center"
           />
         </picture>
+        <HeroVideo poster={desktop.src} />
         <div className="absolute inset-0 bg-linear-to-t from-night from-25% via-night/60 via-50% to-transparent sm:from-night/90 sm:via-night/40 lg:bg-linear-to-r lg:from-night/85 lg:via-night/30 lg:to-transparent" />
       </div>
 
@@ -73,7 +75,7 @@ export function Hero() {
         </div>
       </div>
 
-      <p className="absolute bottom-3 right-5 text-[11px] text-cream/55 sm:right-8">Ilustrační fotografie vytvořená pomocí AI</p>
+      <p className="absolute bottom-3 right-5 text-[11px] text-cream/55 sm:right-8">Ilustrační fotografie a video vytvořené pomocí AI</p>
     </section>
   );
 }
