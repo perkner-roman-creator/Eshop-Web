@@ -11,18 +11,18 @@ const MOBILE_SIZES = "max(100vw, 480px)";
 
 export function Hero() {
   const { props: desktop } = getImageProps({
-    src: "/editorial/hero-night-desktop.jpg",
+    src: "/editorial/hero-night-v2-desktop.jpg",
     alt: HERO_ALT,
-    width: 1376,
-    height: 768,
+    width: 1536,
+    height: 1024,
     quality: 90,
     sizes: DESKTOP_SIZES,
   });
   const { props: mobile } = getImageProps({
-    src: "/editorial/hero-night-mobile.jpg",
+    src: "/editorial/hero-night-v2-mobile.jpg",
     alt: HERO_ALT,
-    width: 512,
-    height: 768,
+    width: 1024,
+    height: 1536,
     quality: 75,
     sizes: MOBILE_SIZES,
   });
@@ -41,7 +41,7 @@ export function Hero() {
             alt={HERO_ALT}
             loading="eager"
             fetchPriority="high"
-            className="size-full object-cover object-top lg:object-[85%_center] xl:object-center"
+            className="size-full object-cover object-top lg:object-contain lg:object-right"
           />
         </picture>
         <div className="absolute inset-0 bg-linear-to-t from-night from-25% via-night/60 via-50% to-transparent sm:from-night/90 sm:via-night/40 lg:bg-linear-to-r lg:from-night/85 lg:via-night/30 lg:to-transparent" />
