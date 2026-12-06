@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --c-ivory: #faf8f4;
+  --c-paper: #ffffff;
+  --c-ink: #17140f;
+  --c-stone: #6d665c;
+  --c-line: #e8e2d8;
+  --c-sand: #f1ece3;
+  --c-accent: #b4532a;
+  --c-accent-dark: #8f3f1d;
+}
+
+.dark {
+  color-scheme: dark;
+  --c-ivory: #14110d;
+  --c-paper: #1e1a15;
+  --c-ink: #f3eee6;
+  --c-stone: #a79f93;
+  --c-line: #332d26;
+  --c-sand: #201c17;
+  --c-accent: #d4703f;
+  --c-accent-dark: #f0a57f;
+}
+
+@theme inline {
+  --color-ivory: var(--c-ivory);
+  --color-paper: var(--c-paper);
+  --color-ink: var(--c-ink);
+  --color-stone: var(--c-stone);
+  --color-line: var(--c-line);
+  --color-sand: var(--c-sand);
+  --color-accent: var(--c-accent);
+  --color-accent-dark: var(--c-accent-dark);
+  --color-accent-light: #d4703f;
+  --color-night: #17140f;
+  --color-cream: #faf8f4;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Pole s vlastním zvýrazněním (obalující prvek řeší :focus-within), aby nevznikal hranatý rámeček uvnitř. */
+.input-bare:focus-visible {
+  outline: none;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease both;
+}
+
+.animate-page-in {
+  animation: fade-up 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

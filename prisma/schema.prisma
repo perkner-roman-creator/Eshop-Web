@@ -1,0 +1,96 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+model Order {
+  id             String      @id @default(cuid())
+  orderNumber    String      @unique
+  status         String      @default("PENDING")
+  paymentMethod  String      @default("COD")
+  paymentStatus  String      @default("UNPAID")
+  stripeSession  String?
+  email          String
+  firstName      String
+  lastName       String
+  phone          String
+  street         String
+  city           String
+  postalCode     String
+  country        String      @default("CZ")
+  note           String?
+  shippingMethod String
+  carrier        String      @default("")
+  pickupPoint    String?
+  trackingNumber String?
+  discountCode   String?
+  discountAmount Int         @default(0)
+  subtotal       Int
+  shippingCost   Int
+  total          Int
+  createdAt      DateTime    @default(now())
+  items          OrderItem[]
+}
+
+model OrderItem {
+  id          String @id @default(cuid())
+  orderId     String
+  productId   String
+  productName String
+  color       String
+  size        String
+  unitPrice   Int
+  quantity    Int
+  order       Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+}
+
+model Product {
+  id             String   @id
+  slug           String   @unique
+  name           String
+  category       String
+  price          Int
+  compareAtPrice Int?
+  badge          String?
+  description    String
+  active         Boolean  @default(true)
+  stock          String
+  updatedAt      DateTime @updatedAt
+}
+
+model DiscountCode {
+  code        String    @id
+  type        String
+  value       Int
+  minSubtotal Int       @default(0)
+  active      Boolean   @default(true)
+  usageLimit  Int?
+  used        Int       @default(0)
+  expiresAt   DateTime?
+  createdAt   DateTime  @default(now())
+}
+
+model Review {
+  id          String   @id @default(cuid())
+  productSlug String
+  author      String
+  rating      Int
+  title       String?
+  body        String
+  approved    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  @@index([productSlug])
+}
+
+model Subscriber {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  token          String    @unique @default(cuid())
+  unsubscribedAt DateTime?
+  createdAt      DateTime  @default(now())
+}
