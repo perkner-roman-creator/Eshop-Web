@@ -28,6 +28,26 @@ export const BagIcon = (p: IconProps) => (
   </Icon>
 );
 
+export const InstagramIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <rect x="2" y="2" width="20" height="20" rx="5" />
+    <circle cx="12" cy="12" r="4" />
+    <path d="M17.5 6.5h.01" />
+  </Icon>
+);
+
+export const FacebookIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z" />
+  </Icon>
+);
+
+export const TikTokIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M9 12a4 4 0 1 0 4 4V3a5 5 0 0 0 5 5" />
+  </Icon>
+);
+
 export const MenuIcon = (p: IconProps) => (
   <Icon {...p}>
     <path d="M4 7h16M4 12h16M4 17h16" />

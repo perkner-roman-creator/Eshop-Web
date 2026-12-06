@@ -1,7 +1,15 @@
 import Link from "next/link";
 import { OpenChatButton } from "@/components/chat/OpenChatButton";
+import { FacebookIcon, InstagramIcon, TikTokIcon } from "@/components/ui/icons";
 import { CATEGORIES } from "@/lib/catalog";
 import { SITE } from "@/lib/site";
+
+// Odkazy jsou zatím ukázkové, před spuštěním doplňte adresy skutečných profilů.
+const SOCIAL_LINKS = [
+  { label: "Instagram", href: "#", Icon: InstagramIcon },
+  { label: "Facebook", href: "#", Icon: FacebookIcon },
+  { label: "TikTok", href: "#", Icon: TikTokIcon },
+];
 
 export function Footer() {
   return (
@@ -14,6 +22,19 @@ export function Footer() {
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-cream/65">
             Nadčasové oblečení z kvalitních materiálů. Čisté střihy, barvy, které se snadno kombinují, a kousky, které vydrží víc než jednu sezónu.
           </p>
+          <ul className="mt-6 flex gap-3">
+            {SOCIAL_LINKS.map(({ label, href, Icon }) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  aria-label={label}
+                  className="grid size-10 place-items-center rounded-full border border-cream/25 text-cream/80 transition hover:border-cream hover:bg-cream hover:text-night"
+                >
+                  <Icon />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div>
