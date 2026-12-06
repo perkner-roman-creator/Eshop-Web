@@ -25,7 +25,7 @@ export default function SizeChartPage() {
       eyebrow="Pomoc s výběrem"
       title="Velikostní tabulka"
       intro="Rozměry těla v centimetrech. Pokud jste mezi velikostmi, doporučujeme spíš větší."
-      placeholder="Hodnoty jsou orientační a vycházejí z obecného značení velikostí, ne z rozměrů konkrétních kousků. Před spuštěním je nahraďte skutečnými rozměry vašeho zboží."
+      placeholder="FashionHub je ukázkový portfolio projekt, ne skutečný obchod. Hodnoty jsou orientační a vycházejí z obecného značení velikostí."
     >
       <InfoSection title="Trička, mikiny, svetry, bundy a šaty">
         <Table

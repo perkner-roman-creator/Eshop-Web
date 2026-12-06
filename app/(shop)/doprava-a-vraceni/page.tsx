@@ -11,7 +11,7 @@ export default function ShippingPage() {
       eyebrow="Informace"
       title="Doprava a vrácení"
       intro="Jak a kdy vám zboží doručíme a jak ho můžete vrátit."
-      placeholder="Ceny dopravy v obchodě jsou orientační a musí je nastavit provozovatel podle smlouvy s dopravcem. Postup vrácení a adresu pro zaslání zboží musí doplnit provozovatel."
+      placeholder="FashionHub je ukázkový portfolio projekt, ne skutečný obchod. Ceny dopravy jsou orientační a texty fiktivní."
     >
       <InfoSection title="Doprava">
         <p>Objednávky odesíláme do 24 hodin. Můžete si vybrat z těchto způsobů dopravy:</p>
@@ -29,11 +29,11 @@ export default function ShippingPage() {
       <InfoSection title="Vrácení zboží">
         <p>Zboží můžete vrátit do {SITE.returnDays} dní od převzetí.</p>
         <p>Adresa pro zaslání vráceného zboží: {SHOP.address}</p>
-        <p>Postup vrácení a vrácení peněz: [Doplňte postup, například formulář, způsob zaslání a lhůtu pro vrácení peněz].</p>
+        <p>Postup vrácení: vyplňte krátký formulář v balíku nebo napište na {SHOP.email}, zboží zabalte a zašlete na výše uvedenou adresu. Peníze vracíme do 14 dnů od obdržení zboží stejným způsobem, jakým jste platili.</p>
       </InfoSection>
 
       <InfoSection title="Reklamace">
-        <p>[Doplňte postup reklamace zboží a kontakt, na který se zákazník může obrátit].</p>
+        <p>Vadu zboží nám oznamte e-mailem na {SHOP.email} s číslem objednávky a popisem a fotografií vady. Reklamaci vyřídíme do 30 dnů.</p>
       </InfoSection>
     </InfoPage>
   );

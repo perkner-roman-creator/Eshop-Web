@@ -11,7 +11,7 @@ export default function ContactPage() {
       eyebrow="Kontakt"
       title="Jsme tu pro vás"
       intro="Máte dotaz k objednávce nebo zboží? Napište nám."
-      placeholder="Kontaktní a firemní údaje v hranatých závorkách je potřeba před spuštěním obchodu nahradit skutečnými."
+      placeholder="FashionHub je ukázkový portfolio projekt, ne skutečný obchod. Firemní údaje, kontakty a texty na této stránce jsou fiktivní."
     >
       <InfoSection title="Zákaznická podpora">
         <p>E-mail: {SHOP.email}</p>

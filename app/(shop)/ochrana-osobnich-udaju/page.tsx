@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       eyebrow="Právní informace"
       title="Ochrana osobních údajů"
       intro="Co o vás zpracováváme, proč a jak dlouho."
-      placeholder="Text popisuje skutečné zpracování v tomto e-shopu, ale není právním posudkem. Identifikační údaje provozovatele a lhůty uchování musí doplnit provozovatel a text před spuštěním zkontrolovat právník."
+      placeholder="FashionHub je ukázkový portfolio projekt, ne skutečný obchod. Text popisuje zpracování v tomto e-shopu, ale není právním posudkem a údaje provozovatele jsou fiktivní."
     >
       <InfoSection title="Kdo údaje zpracovává">
         <p>
@@ -53,7 +53,7 @@ export default function PrivacyPage() {
       </InfoSection>
 
       <InfoSection title="Jak dlouho údaje uchováváme">
-        <p>[Doplňte lhůty uchování objednávek, účetních dokladů a údajů z newsletteru.]</p>
+        <p>Objednávky, údaje o platbě a zákaznické údaje uchováváme po dobu nutnou k vyřízení objednávky a po dobu stanovenou zákonem pro účetní doklady (10 let). Údaje z newsletteru uchováváme do odvolání souhlasu.</p>
       </InfoSection>
 
       <InfoSection title="Vaše práva">

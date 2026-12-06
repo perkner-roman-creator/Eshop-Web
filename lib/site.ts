@@ -34,12 +34,13 @@ export function getShippingMethod(id: string): ShippingMethod | undefined {
 export type PaymentMethod = "CARD" | "COD";
 
 export const SHOP = {
-  companyName: "[Doplňte obchodní jméno]",
-  address: "[Doplňte adresu sídla]",
-  companyId: "[Doplňte IČO]",
-  email: "[Doplňte e-mail]",
-  phone: "[Doplňte telefon]",
-  openingHours: "[Doplňte provozní dobu zákaznické podpory]",
+  // Fiktivní údaje pro demonstrační projekt. Před ostrým provozem je nahraďte skutečnými.
+  companyName: "FashionHub s.r.o. (ukázková firma)",
+  address: "Ukázková 123, 110 00 Praha 1",
+  companyId: "12345678 (ukázkové)",
+  email: "info@fashionhub.example",
+  phone: "+420 123 456 789",
+  openingHours: "Po–Pá 9:00–17:00",
 } as const;
 
 export const NAV_LINKS = [
