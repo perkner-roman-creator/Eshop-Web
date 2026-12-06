@@ -34,6 +34,7 @@ export function HeroVideo() {
       loop
       playsInline
       preload="auto"
+      poster="/editorial/hero-poster.jpg"
       aria-hidden="true"
     >
       <source src="/editorial/hero.webm" type="video/webm" />
