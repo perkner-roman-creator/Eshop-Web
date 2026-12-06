@@ -23,7 +23,7 @@ Moderní e-shop s oblečením v čistém, nadčasovém stylu. Kompletní nákupn
 - **AI fotografie** – produkty i záběry modelů jsou vygenerované umělou inteligencí
 
 ## ✨ Funkce
-- Úvodní stránka s hero (na počítači krátké video ve smyčce, na telefonu fotka), pásem kategorií, produkty se záložkami (Novinky, Bestsellery, Ve slevě) a sekcí „Nakupte celý outfit“
+- Úvodní stránka s hero (samostatná fotka pro počítač a telefon), pásem kategorií, produkty se záložkami (Novinky, Bestsellery, Ve slevě) a sekcí „Nakupte celý outfit“
 - Výpis kolekce s filtry (velikost, barva, cena, ve slevě) a řazením, kategorie, vyhledávání v hlavičce
 - Detail produktu: galerie se zvětšením, oblíbené, recenze se schvalováním, upozornění na poslední kusy, „Mohlo by se vám líbit“, naposledy prohlížené
 - Košík uložený v prohlížeči a pokladna: doprava (Zásilkovna, Balíkovna, PPL), výdejní místo, slevový kód, platba dobírkou nebo kartou

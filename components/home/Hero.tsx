@@ -1,29 +1,28 @@
 import { getImageProps } from "next/image";
 import Link from "next/link";
 import { preload } from "react-dom";
-import { HeroVideo } from "@/components/home/HeroVideo";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { buttonClasses } from "@/lib/ui";
 
-const HERO_ALT = "Modelka v námořní prošívané bundě, krémovém svetru a černých kalhotách";
+const HERO_ALT = "Modelka v tmavém saku a béžových kalhotách při procházce noční pražskou ulicí";
 const DESKTOP_MEDIA = "(min-width: 1024px)";
 const DESKTOP_SIZES = "max(100vw, 1540px)";
 const MOBILE_SIZES = "max(100vw, 480px)";
 
 export function Hero() {
   const { props: desktop } = getImageProps({
-    src: "/editorial/hero-desktop-v2.jpg",
+    src: "/editorial/hero-night-desktop.jpg",
     alt: HERO_ALT,
-    width: 3072,
-    height: 1407,
+    width: 1376,
+    height: 768,
     quality: 90,
     sizes: DESKTOP_SIZES,
   });
   const { props: mobile } = getImageProps({
-    src: "/editorial/hero-mobile.jpg",
+    src: "/editorial/hero-night-mobile.jpg",
     alt: HERO_ALT,
-    width: 1600,
-    height: 2400,
+    width: 512,
+    height: 768,
     quality: 75,
     sizes: MOBILE_SIZES,
   });
@@ -42,10 +41,9 @@ export function Hero() {
             alt={HERO_ALT}
             loading="eager"
             fetchPriority="high"
-            className="size-full object-cover object-top lg:object-[62%_center] xl:object-center"
+            className="size-full object-cover object-top lg:object-[85%_center] xl:object-center"
           />
         </picture>
-        <HeroVideo />
         <div className="absolute inset-0 bg-linear-to-t from-night from-25% via-night/60 via-50% to-transparent sm:from-night/90 sm:via-night/40 lg:bg-linear-to-r lg:from-night/85 lg:via-night/30 lg:to-transparent" />
       </div>
 
