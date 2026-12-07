@@ -4,25 +4,25 @@ import { preload } from "react-dom";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { buttonClasses } from "@/lib/ui";
 
-const HERO_ALT = "Modelka v tmavém saku a béžových kalhotách při procházce noční pražskou ulicí";
+const HERO_ALT = "Usměvavá blonďatá modelka v dlouhém velbloudím vlněném kabátu, černém svetru a džínách při procházce noční pražskou ulicí";
 const DESKTOP_MEDIA = "(min-width: 1024px)";
 const DESKTOP_SIZES = "max(100vw, 1540px)";
 const MOBILE_SIZES = "max(100vw, 480px)";
 
 export function Hero() {
   const { props: desktop } = getImageProps({
-    src: "/editorial/hero-night-v2-desktop.jpg",
+    src: "/editorial/hero-night-v4-desktop.jpg",
     alt: HERO_ALT,
-    width: 1536,
-    height: 1024,
+    width: 3072,
+    height: 2048,
     quality: 90,
     sizes: DESKTOP_SIZES,
   });
   const { props: mobile } = getImageProps({
-    src: "/editorial/hero-night-v2-mobile.jpg",
+    src: "/editorial/hero-night-v4-mobile.jpg",
     alt: HERO_ALT,
-    width: 1024,
-    height: 1536,
+    width: 2048,
+    height: 3072,
     quality: 75,
     sizes: MOBILE_SIZES,
   });
