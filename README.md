@@ -47,7 +47,7 @@ Moderní e-shop s oblečením v čistém, nadčasovém stylu. Kompletní nákupn
 ## 🚀 Spuštění
 ```bash
 npm install                      # po instalaci se sám vygeneruje Prisma klient
-docker compose up -d postgres    # lokální PostgreSQL (nebo použijte Neon / Supabase)
+docker compose up -d postgres    # lokální PostgreSQL
 cp .env.local.example .env.local # doplňte DATABASE_URL a ADMIN_PASSWORD
 npx prisma db push               # vytvoří tabulky
 npm run dev
@@ -56,12 +56,6 @@ npm run dev
 Aplikace poběží na http://localhost:3000, administrace na `/admin` (vyžaduje `ADMIN_PASSWORD` alespoň o 8 znacích).
 Všechny proměnné prostředí jsou popsané v `.env.local.example`. Obchod, košík i chatbot fungují bez API klíčů.
 Produkty se při prvním spuštění zkopírují z `lib/catalog.ts` do databáze a upravují se v administraci.
-
-## 🌐 Nasazení (Vercel + Neon)
-1. Vytvořte databázi PostgreSQL (např. zdarma na neon.tech) a zkopírujte `DATABASE_URL`.
-2. Lokálně nastavte tuto adresu v `.env.local` a spusťte `npx prisma db push`.
-3. Na vercel.com zvolte Add New → Project a vyberte repozitář.
-4. Nastavte proměnné: `DATABASE_URL`, `ADMIN_PASSWORD`, `NEXT_PUBLIC_SITE_URL` (adresa na Vercelu), volitelně Stripe, SMTP a OpenAI.
 
 ## ℹ️ Poznámky
 - Jde o **ukázkový portfolio projekt**, ne skutečný obchod. Firemní údaje, kontakty, právní texty, ceny a velikostní tabulka jsou fiktivní. Objednávky na screenshotech jsou vzorové.
