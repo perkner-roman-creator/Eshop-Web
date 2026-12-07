@@ -41,7 +41,7 @@ export function Hero() {
             alt={HERO_ALT}
             loading="eager"
             fetchPriority="high"
-            className="size-full object-cover object-top lg:h-full lg:w-auto lg:max-w-none lg:shrink-0 lg:object-right lg:[mask-image:linear-gradient(to_right,transparent,black_22%)]"
+            className="size-full object-cover object-top lg:h-full lg:w-auto lg:max-w-none lg:shrink-0 lg:object-right lg:mask-[linear-gradient(to_right,transparent,black_22%)]"
           />
         </picture>
         <div className="absolute inset-0 bg-linear-to-t from-night from-25% via-night/60 via-50% to-transparent sm:from-night/90 sm:via-night/40 lg:bg-linear-to-r lg:from-night/85 lg:via-night/30 lg:to-transparent" />
